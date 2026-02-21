@@ -1,0 +1,101 @@
+nombre,apellido,lugarNacimiento,fechaNacimiento
+Goku,Son,Montaña Paozu,1984-04-16
+Naruto,Uzumaki,Aldea Oculta de la Hoja,1999-10-10
+Luffy,Monkey D.,Villa Foosha,1997-05-05
+Levi,Ackerman,Ciudad Subterránea,1980-12-25
+Mikasa,Ackerman,Distrito Shiganshina,1980-02-10
+Eren,Yeager,Distrito Shiganshina,1980-03-30
+Light,Yagami,Tokio,1986-02-28
+L,Lawliet,Winchester,1979-10-31
+Edward,Elric,Resembool,1899-10-11
+Alphonse,Elric,Resembool,1900-01-20
+Ichigo,Kurosaki,Karakura,1985-07-15
+Rukia,Kuchiki,Inuzuri,1860-01-14
+Saitama,Hage,Z-City,1995-02-02
+Killua,Zoldyck,Montaña Kukuroo,1987-07-07
+Gon,Freecss,Isla Ballena,1987-05-05
+Sasuke,Uchiha,Aldea Oculta de la Hoja,1999-07-23
+Kakashi,Hatake,Aldea Oculta de la Hoja,1980-09-15
+Zoro,Roronoa,Villa Shimotsuki,1996-11-11
+Nami,Arlong,Villa Cocoyashi,1998-07-03
+Sanji,Vinsmoke,North Blue,1996-03-02
+Vegeta,Brief,Planeta Vegeta,1984-08-14
+Bulma,Brief,West City,1984-08-18
+Tanjiro,Kamado,Montaña Kumotori,1900-07-14
+Nezuko,Kamado,Montaña Kumotori,1900-12-28
+Zenitsu,Agatsuma,Tokio,1900-09-03
+Inosuke,Hashibira,Montaña Fuji,1900-04-22
+Shoto,Todoroki,Prefectura de Shizuoka,2000-01-11
+Izuku,Midoriya,Prefectura de Shizuoka,2000-07-15
+Katsuki,Bakugo,Prefectura de Shizuoka,2000-04-20
+All Might,Yagi,Tokio,1975-06-10
+Satoru,Gojo,Tokio,1989-12-07
+Yuji,Itadori,Sendai,2003-03-20
+Megumi,Fushiguro,Saitama,2002-12-22
+Nobara,Kugisaki,Iwate,2002-08-07
+Spike,Spiegel,Marte,2044-06-26
+Faye,Valentine,Tierra,1994-08-14
+Shinji,Ikari,Kanagawa,2001-06-06
+Rei,Ayanami,Tokio,2001-03-30
+Asuka,Langley,Alemania,2001-12-04
+Jotaro,Kujo,Tokio,1970-02-01
+Dio,Brando,Londres,1867-04-09
+Jonathan,Joestar,Liverpool,1868-04-04
+Joseph,Joestar,Londres,1920-09-27
+Giorno,Giovanna,Nápoles,1985-04-16
+Yusuke,Urameshi,Tokio,1970-06-10
+Kurama,Minamino,Tokio,1970-06-22
+Hiei,Jaganshi,País de los Glaciares,1972-11-11
+Ken,Kaneki,Tokio,1995-12-20
+Touka,Kirishima,Tokio,1995-07-01
+CC,Isu,Europa Ficticia,1980-01-01
+Lelouch,Lamperouge,Britannia,1999-12-05
+Suzaku,Kururugi,Japón,2000-07-10
+Kenshin,Himura,Kioto,1849-06-20
+Vash,Stampede,Nave Proyectil,1998-07-01
+Mami,Tomoe,Mitakihara,1997-06-04
+Madoka,Kaname,Mitakihara,1997-10-03
+Homura,Akemi,Mitakihara,1997-02-22
+Winry,Rockbell,Resembool,1899-06-15
+Roy,Mustang,Amestris,1885-01-01
+Riza,Hawkeye,Amestris,1887-01-01
+Usagi,Tsukino,Tokio,1977-06-30
+Ami,Mizuno,Tokio,1977-09-10
+Rei,Hino,Tokio,1977-04-17
+Makoto,Kino,Tokio,1977-12-05
+Minako,Aino,Tokio,1977-10-22
+Sakura,Kinomoto,Tomone,1986-04-01
+Syaoran,Li,Hong Kong,1986-07-13
+Yugi,Muto,Ciudad Dominó,1980-06-04
+Seto,Kaiba,Ciudad Dominó,1980-10-25
+Joey,Wheeler,Ciudad Dominó,1981-01-25
+Asta,Staria,Hage,2000-10-04
+Yuno,Grinberryall,Hage,2000-10-04
+Noelle,Silva,Reino del Trébol,2000-11-15
+Meliodas,Demon,Reino de los Demonios,1000-07-25
+Elizabeth,Liones,Reino de Liones,2001-06-12
+Ban,Fox,Ravens,1990-02-14
+King,Fairy,Bosque del Rey Hada,1300-04-01
+Soma,Yukihira,Tokio,2000-11-06
+Erina,Nakiri,Tokio,2000-03-23
+Rimuru,Tempest,Tierra,2010-02-20
+Milim,Nava,Reino Dragón,1500-11-12
+Tatsumaki,Fubuki,Z-City,1992-07-12
+Genos,Cyborg,Ciudad Desconocida,2001-05-25
+Mugen,Ryukyu,Islas Ryukyu,1850-03-12
+Jin,Saito,Edo,1848-10-15
+Fuu,Kasami,Edo,1855-09-02
+Lucy,Heartfilia,Magnolia,0767-07-01
+Natsu,Dragneel,Reino de Mildian,0777-07-07
+Erza,Scarlet,Rosemary Village,0765-04-07
+Gray,Fullbuster,Isvan,0766-02-20
+Sebastian,Michaelis,Infierno,1800-10-31
+Ciel,Phantomhive,Londres,1875-12-14
+Tsunade,Senju,Aldea de la Hoja,1950-08-02
+Jiraiya,Ogata,Aldea de la Hoja,1950-11-11
+Orochimaru,Hebi,Aldea de la Hoja,1950-10-27
+Mina,Ashido,Chiba,2000-07-30
+Tsuyu,Asui,Prefectura de Aichi,2000-02-12
+Tohru,Honda,Tokio,1982-05-06
+Kyo,Soma,Tokio,1981-12-20
+Yuki,Soma,Tokio,1982-09-12
